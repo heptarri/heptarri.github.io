@@ -21,7 +21,6 @@
   --vp-c-brand-2: #ffad92;
   --rule: #484640;
 }
-.VPNavBar.home { background: var(--vp-c-bg) !important; }
 .VPNavBarTitle .title { font: italic 22px var(--print); }
 .VPNavBar .VPNavBarSearchButton { background: transparent; color: inherit; }
 .VPNavBarSearchButton :is(.keys,.text) { display: none; }
