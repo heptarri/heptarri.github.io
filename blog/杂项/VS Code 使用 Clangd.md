@@ -32,11 +32,11 @@ Platform: arm64-apple-darwin25.4.0
 
 此后，在 Visual Studio Code 中安装 clangd 插件：
 
-![](assets/Pasted%20image%2020260521144644.png)
+![733](assets/Pasted%20image%2020260521144644.png)
 
 安装后，按下 `Command+Shift+P`，输入 `user settings json` 查找：
 
-![](assets/Pasted%20image%2020260521144732.png)
+![733](assets/Pasted%20image%2020260521144732.png)
 
 在文件末尾添加：
 
@@ -52,14 +52,14 @@ Platform: arm64-apple-darwin25.4.0
 
 即可。在 C/C++ 文件中编码即可使用其代码补全等功能：
 
-![](assets/Pasted%20image%2020260521144841.png)
+![822](assets/Pasted%20image%2020260521144841.png)
 
 ## 配置 LLDB
 
 该配置项相对简单。在 Visual Studio Code 插件库中搜索 CodeLLDB：
 
-![](assets/Pasted%20image%2020260521144941.png)
+![751](assets/Pasted%20image%2020260521144941.png)
 
 安装即可。安装后，在 `launch.json` 中就可以找到 LLDB 相关配置了。
 
-![](assets/Pasted%20image%2020260521145023.png)
+![647](assets/Pasted%20image%2020260521145023.png)

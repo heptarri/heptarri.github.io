@@ -1,1 +1,7 @@
-{}
+{
+  "translucency": true,
+  "baseFontSizeAction": true,
+  "accentColor": "#7086f5",
+  "showViewHeader": false,
+  "showRibbon": false
+}

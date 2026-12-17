@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "强化学习/马尔科夫过程.md",
+                "file": "LeRobot 源码解读/LeRobot 项目架构.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "马尔科夫过程"
+              "title": "LeRobot 项目架构"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ARM Cortex-M/ARM 链接文件.md",
+                "file": "LeRobot 源码解读/LeRobot 项目架构.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for ARM 链接文件"
+              "title": "反向链接"
             }
           },
           {
@@ -115,12 +115,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ARM Cortex-M/Cortex-M 启动文件.md",
+                "file": "LeRobot 源码解读/LeRobot 项目架构.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Cortex-M 启动文件 的出链列表"
+              "title": "出链"
             }
           },
           {
@@ -135,7 +135,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "标签"
             }
           },
           {
@@ -149,7 +149,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "All properties"
+              "title": "添加笔记属性"
             }
           },
           {
@@ -158,9 +158,9 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "强化学习/马尔科夫过程.md",
-                "followCursor": true,
-                "showSearch": false,
+                "file": "LeRobot 源码解读/LeRobot 项目架构.md",
+                "followCursor": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
@@ -172,7 +172,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 324.5
+    "width": 344.8828125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -187,12 +187,21 @@
   },
   "active": "55d97cb52d8c437f",
   "lastOpenFiles": [
+    "file:/Users/heptari/Documents/ChatGPT/FSAC 无人驾驶系统架构设计/Alderbend/alder-yard/CLAUDE.md",
+    "LeRobot 源码解读/LeRobot 概述.md",
+    "LeRobot 源码解读/LeRobot 项目架构.md",
+    "现代 C++/函数式思想.md",
+    "AUTOSAR/AUTOSAR 实践/漩涡遨游资料踩坑.md",
+    "强化学习/马尔科夫过程.md",
     "强化学习/强化学习概述.md",
     "强化学习/Actor-Critic 算法.md",
+    "杂项/CMake & Makefile.md",
+    "杂项/Linux Architecture.md",
+    "杂项/VS Code 使用 Clangd.md",
+    "物理仿真器实现",
     "强化学习/TRPO 与 PPO 算法.md",
     "强化学习/DQN 及其进阶算法.md",
     "强化学习/动态规划与时序差分.md",
-    "现代 C++/函数式思想.md",
     "现代 C++/多线程与任务编排.md",
     "现代 C++/原子操作与内存序.md",
     "现代 C++/模板与编译期编程.md",
@@ -207,14 +216,6 @@
     "强化学习/前沿篇/目标导向的强化学习.md",
     "强化学习/前沿篇/模型预测控制与策略优化.md",
     "强化学习/前沿篇/模仿学习.md",
-    "强化学习/前沿篇/离线的强化学习.md",
-    "强化学习/前沿篇/多智能体强化学习.md",
-    "内存与 C/内存管理.md",
-    "内存与 C/C 类型系统.md",
-    "内存与 C/栈帧与堆分配.md",
-    "内存与 C/内存与 C 导论.md",
-    "内存与 C/计算机存储体系.md",
-    "内存与 C/并发内存模型与缓存一致性.md",
     "LeRobot 源码解读/功能模块解释/处理器",
     "LeRobot 源码解读/功能模块解释/策略解释",
     "LeRobot 源码解读/功能模块解释",
@@ -225,7 +226,6 @@
     "内存与 C",
     "现代 C++",
     "Zephyr RTOS/Zephyr 实战/Zephyr RTOS 核心功能参考",
-    "Zephyr RTOS/Zephyr 实战/Zephyr 外设配置参考",
     "Zephyr RTOS/Zephyr 实战/assets/Pasted image 20260517005022.png",
     "Zephyr RTOS/Zephyr 实战/assets/Pasted image 20260516113822.png",
     "Zephyr RTOS/Zephyr 实战/assets/Pasted image 20260516000926.png",
