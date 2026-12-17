@@ -1,5 +1,48 @@
 :root {
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #2696e0, #b5a1e4);
+  --print: Georgia, 'Songti SC', 'Noto Serif CJK SC', SimSun, serif;
+  --vp-c-bg: #faf9f5;
+  --vp-c-bg-alt: #f4f2ec;
+  --vp-c-bg-soft: #f1f0ea;
+  --vp-c-text-1: #252522;
+  --vp-c-text-2: #63615b;
+  --vp-c-brand-1: #aa3d25;
+  --vp-c-brand-2: #c4492d;
+  --vp-c-brand-3: #af3d26;
+  --accent: #e4522d;
+  --rule: #d8d6cc;
 }
-
+.dark {
+  --vp-c-bg: #1c1c1a;
+  --vp-c-bg-alt: #171715;
+  --vp-c-bg-soft: #272724;
+  --vp-c-text-1: #eeeae2;
+  --vp-c-text-2: #bbb7ad;
+  --vp-c-brand-1: #ff997a;
+  --vp-c-brand-2: #ffad92;
+  --rule: #484640;
+}
+.VPNavBar.home { background: var(--vp-c-bg) !important; }
+.VPNavBarTitle .title { font: italic 22px var(--print); }
+.VPNavBar .VPNavBarSearchButton { background: transparent; color: inherit; }
+.VPNavBarSearchButton :is(.keys,.text) { display: none; }
+.VPNavBarSearchButton .vpi-search { font-size: 18px; }
+@media (min-width: 768px) {
+  .VPNavBar .menu { order: -1; margin-left: auto; }
+  .VPNavBar .search { flex-grow: 0; padding-left: 12px; }
+}
+.VPHome { overflow-x: clip; }
+.VPHome .vp-doc.container { max-width: 780px; }
+.VPHome details { border-bottom: 1px solid var(--rule); padding: 18px 0; }
+.VPHome summary { cursor: pointer; color: var(--vp-c-text-2); }
+.VPDoc .vp-doc { overflow-wrap: anywhere; }
+.VPDoc .vp-doc :is(p, li) { line-height: 1.95; }
+.VPDoc .vp-doc :is(h1,h2), .literary-title { font-family: var(--print); line-height: 1.45; }
+.vp-doc .katex-display { overflow-x: auto; overflow-y: hidden; padding: .6em 0; }
+.vp-doc img { max-width: 100%; height: auto; margin: 1.6em auto; }
+.literary-title h1 { font-size: 36px; margin-bottom: 12px; }
+.literary-title time { color: var(--vp-c-text-2); letter-spacing: .08em; }
+.literary-title { margin-bottom: 40px; }
+.literary-title + main .vp-doc p { font: 18px/2 var(--print); margin: .55em 0; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

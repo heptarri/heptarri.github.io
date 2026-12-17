@@ -91,12 +91,15 @@ const customElements = [
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+    lang: 'zh-CN',
     title: "Heptari's Inn",
     description: "Development Documents of Heptari",
     themeConfig: {
         // https://vitepress.dev/reference/default-theme-config
         nav: [
             { text: '首页', link: '/' },
+            { text: '开发文档', link: '/base' },
+            { text: '诗与散文', link: '/writings' },
             { text: '关于我', link: '/about' }
         ],
 
@@ -108,17 +111,24 @@ export default defineConfig({
         }),
 
         search: {
-            provider: 'local'
+            provider: 'local',
+            options: { locales: { root: { translations: {
+                button: { buttonText: '搜索', buttonAriaLabel: '搜索文章' },
+                modal: { noResultsText: '没有找到相关内容', resetButtonTitle: '清空搜索' }
+            } } } }
         },
 
         socialLinks: [
             { icon: 'github', link: 'https://github.com/heptarri' }
         ],
 
-        logo: "/archlinux.svg",
+        outline: { label: '本页目录', level: [2, 3] },
+        sidebarMenuLabel: '目录',
+        returnToTopLabel: '返回顶部',
+        docFooter: { prev: '上一篇', next: '下一篇' },
 
         footer: {
-            message: "Released under MIT License",
+            message: "文字 CC BY-SA 4.0 · 代码 MIT",
             copyright: "Copyright (c) 2017-2026 Heptari"
         }
     },

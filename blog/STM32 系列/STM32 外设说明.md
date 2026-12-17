@@ -1,10 +1,3 @@
----
-head:
-  - - link
-    - rel: stylesheet
-      href: https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.5.1/katex.min.css
----
-
 # STM32 外设说明
 
 STM32 提供了一系列外设（Perphirel）用于进行内外部交互和通信。本文对各外设的作用原理、系统架构等进行描述，不包含针对某种工具的使用说明。
